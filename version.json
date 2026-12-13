@@ -1,0 +1,19 @@
+{
+  "version": "1.0.0",
+  "versionName": "1.0.0",
+  "code": 1,
+  "versionCode": 1,
+  "size": "3,7 MB",
+  "bytes": 3928847,
+  "force": false,
+  "date": "2026-12-13",
+  "apk": "https://raw.githubusercontent.com/lcltaro999-byte/zelda-mark/main/Zelda-Mark.apk?v=1",
+  "url": "https://raw.githubusercontent.com/lcltaro999-byte/zelda-mark/main/Zelda-Mark.apk",
+  "notes": [
+    "Ra mắt Zelda Mark 1.0.0: Chụp ảnh & quay video đóng dấu Giờ chuẩn mạng, tọa độ GPS, Bản đồ Mini & mã QR ngoại tuyến",
+    "10 mẫu khung đóng dấu mở khóa 100% (3 mẫu chuyên Shop Điện Thoại: Kiểm định IMEI, Niêm phong Ship COD, Sửa chữa Trước/Sau)",
+    "Ghép ảnh báo cáo Trước/Sau & 6 góc máy, Chấm công Vào/Ra ca tự tính công, Quy trình chụp bắt buộc & Giám định SHA-256",
+    "Xuất Biên bản PDF chuẩn A4 ZELDA PHONE, Nhật ký Excel (.csv) tiếng Việt & Bản đồ Google Earth (.kml)",
+    "Tích hợp tự động kiểm tra và tải bản cập nhật ngầm ngay dưới nền ứng dụng"
+  ]
+}
