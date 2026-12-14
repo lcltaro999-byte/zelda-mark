@@ -1,18 +1,17 @@
 {
-  "version": "1.1.0",
-  "versionName": "1.1.0",
-  "code": 2,
-  "versionCode": 2,
+  "version": "1.2.0",
+  "versionName": "1.2.0",
+  "code": 3,
+  "versionCode": 3,
   "size": "3,8 MB",
-  "bytes": 3949739,
+  "bytes": 3950687,
   "force": false,
   "date": "2026-12-14",
-  "apk": "https://raw.githubusercontent.com/lcltaro999-byte/zelda-mark/main/Zelda-Mark.apk?v=2",
+  "apk": "https://raw.githubusercontent.com/lcltaro999-byte/zelda-mark/main/Zelda-Mark.apk?v=3",
   "url": "https://raw.githubusercontent.com/lcltaro999-byte/zelda-mark/main/Zelda-Mark.apk",
   "notes": [
-    "Giao diện 3 tab tinh gọn mới: mở lên là chụp ngay, tập trung 100% vào gắn thông tin & tùy biến tự do",
-    "Mẫu dấu Băng Ngang Thương Hiệu mới: ô màu tiêu đề, đồng hồ lớn, tự tạo Logo huy hiệu ngành nghề (Xe dịch vụ, Giao hàng, Quán ăn, Công trình...) hoặc tải Logo riêng",
-    "Tự do thêm/xóa các dòng Ghi chú, Dịch vụ, SĐT kèm thanh chèn nhanh biểu tượng & lưu Bộ mẫu riêng 1 chạm",
-    "Biểu tượng ứng dụng (Icon Mẫu A: Máy ảnh & Tem dấu) mới đồng bộ nhận diện ZELDA"
+    "Tự động lưu thẳng ảnh vào Bộ sưu tập (Thư viện ảnh) của điện thoại ngay sau khi bấm chụp (Album ZeldaMark), không cần bấm tải thủ công",
+    "Có nút bật/tắt nhanh \"Tự lưu\" ngay trên màn hình chụp và trong Cài đặt",
+    "Mẫu dấu Băng Ngang Thương Hiệu đa ngành, tự tạo Huy hiệu Logo ngành nghề & tùy biến dòng thông tin tự do 100%"
   ]
 }
