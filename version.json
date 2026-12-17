@@ -1,17 +1,17 @@
 {
-  "version": "1.2.1",
-  "versionName": "1.2.1",
-  "code": 4,
-  "versionCode": 4,
+  "version": "1.2.2",
+  "versionName": "1.2.2",
+  "code": 5,
+  "versionCode": 5,
   "size": "3,8 MB",
-  "bytes": 3954151,
+  "bytes": 3956399,
   "force": false,
   "date": "2026-12-17",
-  "apk": "https://raw.githubusercontent.com/lcltaro999-byte/zelda-mark/main/Zelda-Mark.apk?v=4",
+  "apk": "https://raw.githubusercontent.com/lcltaro999-byte/zelda-mark/main/Zelda-Mark.apk?v=5",
   "url": "https://raw.githubusercontent.com/lcltaro999-byte/zelda-mark/main/Zelda-Mark.apk",
   "notes": [
-    "Sửa triệt để lỗi một số dòng máy Android chỉ hiện phông mặc định mà không lên ống kính Camera thật",
-    "Tách riêng luồng xin quyền Camera & GPS tuần tự, bổ sung 6 tầng mở ống kính dự phòng tương thích mọi dòng máy Xiaomi, Samsung, OPPO, Vivo",
-    "Tự động kết nối lại Camera khi khóa màn hình hoặc quay lại từ Zalo / Cài đặt, kèm nút cấp quyền 1 chạm"
+    "Sửa dứt điểm lỗi vừa mở ứng dụng không tự bật bảng hỏi quyền Máy ảnh trên một số điện thoại Android (phải ra Cài đặt cấp thủ công)",
+    "Đợi cửa sổ ứng dụng hiển thị hoàn tất trên Main UI Thread mới bật hộp thoại hỏi quyền Camera, kèm tự động thử lại nếu hệ thống hủy sớm lúc chuyển cảnh",
+    "Nếu máy từng bấm \"Không hỏi lại\", chạm \"Cấp quyền Máy ảnh\" sẽ dẫn thẳng tới trang Quyền ứng dụng và tự mở ống kính ngay khi quay lại"
   ]
 }

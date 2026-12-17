@@ -2,12 +2,12 @@
 
 Ứng dụng thuộc hệ sinh thái **ZELDA PHONE** (`vn.zeldaphone.mark`).
 
-- **Phiên bản mới nhất:** `1.2.1` (mã build `4`, dung lượng `3,8 MB`)
+- **Phiên bản mới nhất:** `1.2.2` (mã build `5`, dung lượng `3,8 MB`)
 - **Tải cài đặt trực tiếp:** [Zelda-Mark.apk](Zelda-Mark.apk)
 
-### Điểm mới trong bản 1.2.1
-- Sửa triệt để lỗi một số dòng máy Android chỉ hiện phông mặc định mà không lên ống kính Camera thật
-- Tách riêng luồng xin quyền Camera & GPS tuần tự, bổ sung 6 tầng mở ống kính dự phòng tương thích mọi dòng máy Xiaomi, Samsung, OPPO, Vivo
-- Tự động kết nối lại Camera khi khóa màn hình hoặc quay lại từ Zalo / Cài đặt, kèm nút cấp quyền 1 chạm
+### Điểm mới trong bản 1.2.2
+- Sửa dứt điểm lỗi vừa mở ứng dụng không tự bật bảng hỏi quyền Máy ảnh trên một số điện thoại Android (phải ra Cài đặt cấp thủ công)
+- Đợi cửa sổ ứng dụng hiển thị hoàn tất trên Main UI Thread mới bật hộp thoại hỏi quyền Camera, kèm tự động thử lại nếu hệ thống hủy sớm lúc chuyển cảnh
+- Nếu máy từng bấm "Không hỏi lại", chạm "Cấp quyền Máy ảnh" sẽ dẫn thẳng tới trang Quyền ứng dụng và tự mở ống kính ngay khi quay lại
 
 > Ứng dụng tự kiểm tra `version.json` tại kho này và tải bản cập nhật trực tiếp dưới nền.
