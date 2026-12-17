@@ -1,17 +1,17 @@
 {
-  "version": "1.2.0",
-  "versionName": "1.2.0",
-  "code": 3,
-  "versionCode": 3,
+  "version": "1.2.1",
+  "versionName": "1.2.1",
+  "code": 4,
+  "versionCode": 4,
   "size": "3,8 MB",
-  "bytes": 3950687,
+  "bytes": 3954151,
   "force": false,
-  "date": "2026-12-14",
-  "apk": "https://raw.githubusercontent.com/lcltaro999-byte/zelda-mark/main/Zelda-Mark.apk?v=3",
+  "date": "2026-12-17",
+  "apk": "https://raw.githubusercontent.com/lcltaro999-byte/zelda-mark/main/Zelda-Mark.apk?v=4",
   "url": "https://raw.githubusercontent.com/lcltaro999-byte/zelda-mark/main/Zelda-Mark.apk",
   "notes": [
-    "Tự động lưu thẳng ảnh vào Bộ sưu tập (Thư viện ảnh) của điện thoại ngay sau khi bấm chụp (Album ZeldaMark), không cần bấm tải thủ công",
-    "Có nút bật/tắt nhanh \"Tự lưu\" ngay trên màn hình chụp và trong Cài đặt",
-    "Mẫu dấu Băng Ngang Thương Hiệu đa ngành, tự tạo Huy hiệu Logo ngành nghề & tùy biến dòng thông tin tự do 100%"
+    "Sửa triệt để lỗi một số dòng máy Android chỉ hiện phông mặc định mà không lên ống kính Camera thật",
+    "Tách riêng luồng xin quyền Camera & GPS tuần tự, bổ sung 6 tầng mở ống kính dự phòng tương thích mọi dòng máy Xiaomi, Samsung, OPPO, Vivo",
+    "Tự động kết nối lại Camera khi khóa màn hình hoặc quay lại từ Zalo / Cài đặt, kèm nút cấp quyền 1 chạm"
   ]
 }
